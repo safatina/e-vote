@@ -1,0 +1,26 @@
+@"
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Backend
+**/bin/
+**/obj/
+**/.vs/
+**/appsettings.Development.json
+**/secrets.json
+
+# Frontend
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+"@ | Set-Content .gitignore
